@@ -9,3 +9,9 @@ fastapi
 uvicorn
 sse_starlette
 langchain-google-genai
+bs4
+chromadb
+faiss-cpu
+langchain-google-genai
+pypdf
+langchain-ollama
